@@ -1,0 +1,12 @@
+{
+  "id": "tasbihana",
+  "name": "تسبيحانة",
+  "description": "تسبيح وأذكار وقرآن في تطبيق واحد، بتصميم عربي هادي وواجهة مريحة للعين. بيشتغل من غير نت.",
+  "category": "إسلاميات",
+  "section": "bahr",
+  "developer": "المهندس عادل عبدالرحمن",
+  "developerId": "adel",
+  "icon": "icon.png",
+  "downloads": 0,
+  "packageName": "com.adlmsr.tasbihana"
+}

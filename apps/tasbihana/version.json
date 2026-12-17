@@ -1,0 +1,14 @@
+{
+  "app": "tasbihana",
+  "displayName": "تسبيحانة",
+  "versionCode": 49,
+  "versionName": "3.29",
+  "minSupportedVersionCode": 1,
+  "mandatory": false,
+  "apkUrl": "https://adel404.github.io/app-updates/apps/tasbihana/tasbihana-v3.29.apk",
+  "apkSizeBytes": 7302619,
+  "sha256": "14b6dcd3a218ed62610e1ed5b9a243876f21c56eddb880cefe6777306ecdd315",
+  "releaseNotes": "- المواقيت بقت مظبوطة في التوقيت الصيفي\n- تصحيح أسماء خمس سور، والبحث بقى بيلاقيها بالهمزة الصح\n- تعديل نص «عن التطبيق»\n- تنبيه الأذان بقى متوافق مع أندرويد ١٤ وأحدث",
+  "publishedAt": "2026-12-17T18:18:57Z",
+  "packageName": "com.adlmsr.tasbihana"
+}

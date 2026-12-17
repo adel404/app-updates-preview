@@ -1,0 +1,50 @@
+{
+  "app": "tasbihana",
+  "releases": [
+    {
+      "versionCode": 49,
+      "versionName": "3.29",
+      "publishedAt": "2026-12-17T18:18:57Z",
+      "apkSizeBytes": 7302619,
+      "apkUrl": "https://adel404.github.io/app-updates/apps/tasbihana/tasbihana-v3.29.apk",
+      "sha256": "14b6dcd3a218ed62610e1ed5b9a243876f21c56eddb880cefe6777306ecdd315",
+      "releaseNotes": "- المواقيت بقت مظبوطة في التوقيت الصيفي\n- تصحيح أسماء خمس سور، والبحث بقى بيلاقيها بالهمزة الصح\n- تعديل نص «عن التطبيق»\n- تنبيه الأذان بقى متوافق مع أندرويد ١٤ وأحدث"
+    },
+    {
+      "versionCode": 48,
+      "versionName": "3.28",
+      "publishedAt": "2026-12-17T17:14:25Z",
+      "apkSizeBytes": 7302203,
+      "apkUrl": "https://adel404.github.io/app-updates/apps/tasbihana/tasbihana-v3.28.apk",
+      "sha256": "9c12523c4babf19750ed80a720094687f88d8450c174267dead0322b1fd66bc2",
+      "releaseNotes": "- اختيار مكان المواقيت في الأذان: موقعك بالـGPS أو مدينة تختارها\n- شريط تحديث في الواجهة يظهر لما يكون فيه نسخة أحدث ويفضل لحد ما تحدّث\n- الأذان بيعيد ضبط منبّهاته فورًا لما تغيّر المكان\n- إصلاح تراكب في الشاشات الصغيرة"
+    },
+    {
+      "versionCode": 45,
+      "versionName": "3.25",
+      "publishedAt": "2026-12-17T16:33:57Z",
+      "apkSizeBytes": 7298349,
+      "apkUrl": "https://adel404.github.io/app-updates/apps/tasbihana/tasbihana-v3.25.apk",
+      "sha256": "fe5f758f541a81d812c3475f636952b2e9125b4806d0391047cd8481a9df1584",
+      "releaseNotes": "- إصلاح التنقل بين السور: السورة الجاية والسابقة بقت شغالة\n- إصلاح تراكب اختيار الهدف مع الشرائح وسطر «المس السبحة للعدّ»\n- الحلقة والرقم بقوا متجاوبين مع حجم الشاشة\n- الشرائح وكروت الإحصاء بقوا أوضح وأقل زحمة\n- إصلاح خط المصحف"
+    },
+    {
+      "versionCode": 43,
+      "versionName": "3.23",
+      "publishedAt": "2026-12-17T16:04:20Z",
+      "apkSizeBytes": 7297540,
+      "apkUrl": "https://adel404.github.io/app-updates/apps/tasbihana/tasbihana-v3.23.apk",
+      "sha256": "d1f75e79d38af49a02eda95edd3383f7fdf90ecd0e11102de53e414a5ef3dd23",
+      "releaseNotes": "- سطر «٠ من ٣٣» بقى ظاهر تحت الحلقة\n- الحلقة والرقم بقوا متجاوبين مع حجم الشاشة\n- الشرائح وكروت الإحصاء بقوا أوضح وأقل زحمة\n- إصلاح خط المصحف"
+    },
+    {
+      "versionCode": 25,
+      "versionName": "3.5",
+      "publishedAt": "2026-12-17T11:00:00Z",
+      "apkSizeBytes": 6966984,
+      "apkUrl": "https://adel404.github.io/app-updates/apps/tasbihana/tasbihana-v3.5.apk",
+      "sha256": "8fb2004a69f2ad08d527b845424ea99422021975009949a660521a818b20b0e1",
+      "releaseNotes": "الإصدار 3.5 — أول نسخة على متجر البحر."
+    }
+  ]
+}
